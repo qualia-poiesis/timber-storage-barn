@@ -1,0 +1,10 @@
+{
+  "jobs": [
+    {
+      "id": "compile-timber-storage-barn",
+      "kind": "compile",
+      "source": "source/timber-storage-barn.vibe",
+      "out": "dist/timber-storage-barn.hmc"
+    }
+  ]
+}

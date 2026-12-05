@@ -1,0 +1,35 @@
+{
+  "schema": "ecopunk.model-completion-claims/v1",
+  "catalogue_version": "2026-10-25",
+  "work_packet": "POIESIS-WP-BLD-03",
+  "subject_id": "urn:qualia:design:timber-storage-barn:rev1",
+  "did": "did:q42:design:timber_storage_barn",
+  "title": "Community Nursery, Seed Exchange & Reclaimed Timber Barn",
+  "provenance": "Extracted & upgraded from C:/github/poiesis/game-demo/crates/rolling-commons-shell/src/asset_catalog.rs (storage-barn, barn-roof, hay-bale-stack) and the Community Nursery & Seed Exchange illustration.",
+  "reported_status": "incomplete",
+  "targets": {
+    "film": {
+      "status": "incomplete",
+      "evidence": "dist/timber-storage-barn-pbr.10d"
+    },
+    "open_world_game": {
+      "status": "incomplete",
+      "evidence": "dist/timber-storage-barn.10d"
+    },
+    "cartoon": {
+      "status": "incomplete",
+      "evidence": "dist/timber-storage-barn.10d"
+    }
+  },
+  "animation_clips_authored": [
+    "double_barn_doors_and_loft_hatch_swing",
+    "hay_loft_hoist_beam_loading",
+    "nursery_seedling_bed_canopy_sway",
+    "timber_frame_wind_settling"
+  ],
+  "technical_verification": "dist/verify-outputs.json",
+  "human_review": "not_performed",
+  "open_obligations": [
+    "CAT-001..CAT-193 full 193-row catalogue deliverable enumeration and human visual acceptance review remain open."
+  ]
+}

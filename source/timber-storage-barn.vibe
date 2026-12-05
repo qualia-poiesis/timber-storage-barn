@@ -1,0 +1,209 @@
+// Community Nursery, Seed Exchange & Reclaimed Timber Barn (timber-storage-barn) — Showcase-Grade Made-World Hypermedia (.hmc) & Holographic 10D v2 Script
+// Work-Packet: POIESIS-WP-BLD-03 | Organization: github.com/qualia-poiesis/timber-storage-barn | Quality Profile: production16
+requires [capability("capability.invoke")];
+
+// --- Stone Foundation Plinth, Red-Ochre Board-and-Batten Walls & Exposed Cream Timber Framing (+Z Front) ---
+let m_stone_plinth = capability.invoke("hypermedia.manifold.loft", {sections:[[[-2.034,0.0,-1.728],[2.034,0.0,-1.728],[2.064,0.0,-1.698],[2.064,0.0,1.698],[2.034,0.0,1.728],[-2.034,0.0,1.728],[-2.064,0.0,1.698],[-2.064,0.0,-1.698]],[[-2.12,0.018,-1.8],[2.12,0.018,-1.8],[2.15,0.018,-1.77],[2.15,0.018,1.77],[2.12,0.018,1.8],[-2.12,0.018,1.8],[-2.15,0.018,1.77],[-2.15,0.018,-1.77]],[[-2.12,0.222,-1.8],[2.12,0.222,-1.8],[2.15,0.222,-1.77],[2.15,0.222,1.77],[2.12,0.222,1.8],[-2.12,0.222,1.8],[-2.15,0.222,1.77],[-2.15,0.222,-1.77]],[[-2.034,0.24,-1.728],[2.034,0.24,-1.728],[2.064,0.24,-1.698],[2.064,0.24,1.698],[2.034,0.24,1.728],[-2.034,0.24,1.728],[-2.064,0.24,1.698],[-2.064,0.24,-1.698]]],interpolation:"linear",caps:true});
+let m_barn_timber_shell = capability.invoke("hypermedia.manifold.loft", {sections:[[[-1.8708,0.24,-1.5936],[1.8708,0.24,-1.5936],[1.9008,0.24,-1.5636],[1.9008,0.24,1.5636],[1.8708,0.24,1.5936],[-1.8708,0.24,1.5936],[-1.9008,0.24,1.5636],[-1.9008,0.24,-1.5636]],[[-1.95,0.411,-1.66],[1.95,0.411,-1.66],[1.98,0.411,-1.63],[1.98,0.411,1.63],[1.95,0.411,1.66],[-1.95,0.411,1.66],[-1.98,0.411,1.63],[-1.98,0.411,-1.63]],[[-1.95,2.349,-1.66],[1.95,2.349,-1.66],[1.98,2.349,-1.63],[1.98,2.349,1.63],[1.95,2.349,1.66],[-1.95,2.349,1.66],[-1.98,2.349,1.63],[-1.98,2.349,-1.63]],[[-1.8708,2.52,-1.5936],[1.8708,2.52,-1.5936],[1.9008,2.52,-1.5636],[1.9008,2.52,1.5636],[1.8708,2.52,1.5936],[-1.8708,2.52,1.5936],[-1.9008,2.52,1.5636],[-1.9008,2.52,-1.5636]]],interpolation:"linear",caps:true});
+let m_timber_post_0 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-2.0352,0.23,1.5928],[-1.9248,0.23,1.5928],[-1.9128,0.23,1.6048],[-1.9128,0.23,1.7152],[-1.9248,0.23,1.7272],[-2.0352,0.23,1.7272],[-2.0472,0.23,1.7152],[-2.0472,0.23,1.6048]],[[-2.038,0.4025,1.59],[-1.922,0.4025,1.59],[-1.91,0.4025,1.602],[-1.91,0.4025,1.718],[-1.922,0.4025,1.73],[-2.038,0.4025,1.73],[-2.05,0.4025,1.718],[-2.05,0.4025,1.602]],[[-2.038,2.3575,1.59],[-1.922,2.3575,1.59],[-1.91,2.3575,1.602],[-1.91,2.3575,1.718],[-1.922,2.3575,1.73],[-2.038,2.3575,1.73],[-2.05,2.3575,1.718],[-2.05,2.3575,1.602]],[[-2.0352,2.53,1.5928],[-1.9248,2.53,1.5928],[-1.9128,2.53,1.6048],[-1.9128,2.53,1.7152],[-1.9248,2.53,1.7272],[-2.0352,2.53,1.7272],[-2.0472,2.53,1.7152],[-2.0472,2.53,1.6048]]],interpolation:"linear",caps:true});
+let m_timber_post_1 = capability.invoke("hypermedia.manifold.loft", {sections:[[[1.9248,0.23,1.5928],[2.0352,0.23,1.5928],[2.0472,0.23,1.6048],[2.0472,0.23,1.7152],[2.0352,0.23,1.7272],[1.9248,0.23,1.7272],[1.9128,0.23,1.7152],[1.9128,0.23,1.6048]],[[1.922,0.4025,1.59],[2.038,0.4025,1.59],[2.05,0.4025,1.602],[2.05,0.4025,1.718],[2.038,0.4025,1.73],[1.922,0.4025,1.73],[1.91,0.4025,1.718],[1.91,0.4025,1.602]],[[1.922,2.3575,1.59],[2.038,2.3575,1.59],[2.05,2.3575,1.602],[2.05,2.3575,1.718],[2.038,2.3575,1.73],[1.922,2.3575,1.73],[1.91,2.3575,1.718],[1.91,2.3575,1.602]],[[1.9248,2.53,1.5928],[2.0352,2.53,1.5928],[2.0472,2.53,1.6048],[2.0472,2.53,1.7152],[2.0352,2.53,1.7272],[1.9248,2.53,1.7272],[1.9128,2.53,1.7152],[1.9128,2.53,1.6048]]],interpolation:"linear",caps:true});
+let m_timber_post_2 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-2.0352,0.23,-1.7272],[-1.9248,0.23,-1.7272],[-1.9128,0.23,-1.7152],[-1.9128,0.23,-1.6048],[-1.9248,0.23,-1.5928],[-2.0352,0.23,-1.5928],[-2.0472,0.23,-1.6048],[-2.0472,0.23,-1.7152]],[[-2.038,0.4025,-1.73],[-1.922,0.4025,-1.73],[-1.91,0.4025,-1.718],[-1.91,0.4025,-1.602],[-1.922,0.4025,-1.59],[-2.038,0.4025,-1.59],[-2.05,0.4025,-1.602],[-2.05,0.4025,-1.718]],[[-2.038,2.3575,-1.73],[-1.922,2.3575,-1.73],[-1.91,2.3575,-1.718],[-1.91,2.3575,-1.602],[-1.922,2.3575,-1.59],[-2.038,2.3575,-1.59],[-2.05,2.3575,-1.602],[-2.05,2.3575,-1.718]],[[-2.0352,2.53,-1.7272],[-1.9248,2.53,-1.7272],[-1.9128,2.53,-1.7152],[-1.9128,2.53,-1.6048],[-1.9248,2.53,-1.5928],[-2.0352,2.53,-1.5928],[-2.0472,2.53,-1.6048],[-2.0472,2.53,-1.7152]]],interpolation:"linear",caps:true});
+let m_timber_post_3 = capability.invoke("hypermedia.manifold.loft", {sections:[[[1.9248,0.23,-1.7272],[2.0352,0.23,-1.7272],[2.0472,0.23,-1.7152],[2.0472,0.23,-1.6048],[2.0352,0.23,-1.5928],[1.9248,0.23,-1.5928],[1.9128,0.23,-1.6048],[1.9128,0.23,-1.7152]],[[1.922,0.4025,-1.73],[2.038,0.4025,-1.73],[2.05,0.4025,-1.718],[2.05,0.4025,-1.602],[2.038,0.4025,-1.59],[1.922,0.4025,-1.59],[1.91,0.4025,-1.602],[1.91,0.4025,-1.718]],[[1.922,2.3575,-1.73],[2.038,2.3575,-1.73],[2.05,2.3575,-1.718],[2.05,2.3575,-1.602],[2.038,2.3575,-1.59],[1.922,2.3575,-1.59],[1.91,2.3575,-1.602],[1.91,2.3575,-1.718]],[[1.9248,2.53,-1.7272],[2.0352,2.53,-1.7272],[2.0472,2.53,-1.7152],[2.0472,2.53,-1.6048],[2.0352,2.53,-1.5928],[1.9248,2.53,-1.5928],[1.9128,2.53,-1.6048],[1.9128,2.53,-1.7152]]],interpolation:"linear",caps:true});
+let m_timber_post_4 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.8752,0.23,1.6028],[-0.7648,0.23,1.6028],[-0.7528,0.23,1.6148],[-0.7528,0.23,1.7252],[-0.7648,0.23,1.7372],[-0.8752,0.23,1.7372],[-0.8872,0.23,1.7252],[-0.8872,0.23,1.6148]],[[-0.878,0.4025,1.6],[-0.762,0.4025,1.6],[-0.75,0.4025,1.612],[-0.75,0.4025,1.728],[-0.762,0.4025,1.74],[-0.878,0.4025,1.74],[-0.89,0.4025,1.728],[-0.89,0.4025,1.612]],[[-0.878,2.3575,1.6],[-0.762,2.3575,1.6],[-0.75,2.3575,1.612],[-0.75,2.3575,1.728],[-0.762,2.3575,1.74],[-0.878,2.3575,1.74],[-0.89,2.3575,1.728],[-0.89,2.3575,1.612]],[[-0.8752,2.53,1.6028],[-0.7648,2.53,1.6028],[-0.7528,2.53,1.6148],[-0.7528,2.53,1.7252],[-0.7648,2.53,1.7372],[-0.8752,2.53,1.7372],[-0.8872,2.53,1.7252],[-0.8872,2.53,1.6148]]],interpolation:"linear",caps:true});
+let m_timber_post_5 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.7648,0.23,1.6028],[0.8752,0.23,1.6028],[0.8872,0.23,1.6148],[0.8872,0.23,1.7252],[0.8752,0.23,1.7372],[0.7648,0.23,1.7372],[0.7528,0.23,1.7252],[0.7528,0.23,1.6148]],[[0.762,0.4025,1.6],[0.878,0.4025,1.6],[0.89,0.4025,1.612],[0.89,0.4025,1.728],[0.878,0.4025,1.74],[0.762,0.4025,1.74],[0.75,0.4025,1.728],[0.75,0.4025,1.612]],[[0.762,2.3575,1.6],[0.878,2.3575,1.6],[0.89,2.3575,1.612],[0.89,2.3575,1.728],[0.878,2.3575,1.74],[0.762,2.3575,1.74],[0.75,2.3575,1.728],[0.75,2.3575,1.612]],[[0.7648,2.53,1.6028],[0.8752,2.53,1.6028],[0.8872,2.53,1.6148],[0.8872,2.53,1.7252],[0.8752,2.53,1.7372],[0.7648,2.53,1.7372],[0.7528,2.53,1.7252],[0.7528,2.53,1.6148]]],interpolation:"linear",caps:true});
+let m_front_eave_girt = capability.invoke("hypermedia.manifold.loft", {sections:[[[-1.9656,2.41,1.6028],[1.9656,2.41,1.6028],[1.9776,2.41,1.6148],[1.9776,2.41,1.7252],[1.9656,2.41,1.7372],[-1.9656,2.41,1.7372],[-1.9776,2.41,1.7252],[-1.9776,2.41,1.6148]],[[-2.048,2.4205,1.6],[2.048,2.4205,1.6],[2.06,2.4205,1.612],[2.06,2.4205,1.728],[2.048,2.4205,1.74],[-2.048,2.4205,1.74],[-2.06,2.4205,1.728],[-2.06,2.4205,1.612]],[[-2.048,2.5395,1.6],[2.048,2.5395,1.6],[2.06,2.5395,1.612],[2.06,2.5395,1.728],[2.048,2.5395,1.74],[-2.048,2.5395,1.74],[-2.06,2.5395,1.728],[-2.06,2.5395,1.612]],[[-1.9656,2.55,1.6028],[1.9656,2.55,1.6028],[1.9776,2.55,1.6148],[1.9776,2.55,1.7252],[1.9656,2.55,1.7372],[-1.9656,2.55,1.7372],[-1.9776,2.55,1.7252],[-1.9776,2.55,1.6148]]],interpolation:"linear",caps:true});
+// --- Front Double Braced Barn Doors (+Z), Upper Hay-Loft Portal & Hoist Beam ---
+let m_front_barn_door_left = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.7728,0.24,1.6516],[-0.0672,0.24,1.6516],[-0.0552,0.24,1.6636],[-0.0552,0.24,1.7164],[-0.0672,0.24,1.7284],[-0.7728,0.24,1.7284],[-0.7848,0.24,1.7164],[-0.7848,0.24,1.6636]],[[-0.788,0.36,1.65],[-0.052,0.36,1.65],[-0.04,0.36,1.662],[-0.04,0.36,1.718],[-0.052,0.36,1.73],[-0.788,0.36,1.73],[-0.8,0.36,1.718],[-0.8,0.36,1.662]],[[-0.788,1.72,1.65],[-0.052,1.72,1.65],[-0.04,1.72,1.662],[-0.04,1.72,1.718],[-0.052,1.72,1.73],[-0.788,1.72,1.73],[-0.8,1.72,1.718],[-0.8,1.72,1.662]],[[-0.7728,1.84,1.6516],[-0.0672,1.84,1.6516],[-0.0552,1.84,1.6636],[-0.0552,1.84,1.7164],[-0.0672,1.84,1.7284],[-0.7728,1.84,1.7284],[-0.7848,1.84,1.7164],[-0.7848,1.84,1.6636]]],interpolation:"linear",caps:true});
+let m_door_cross_batten_left = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.7397,0.99,1.7208],[-0.1003,0.99,1.7208],[-0.0936,0.99,1.7275],[-0.0936,0.99,1.7525],[-0.1003,0.99,1.7592],[-0.7397,0.99,1.7592],[-0.7464,0.99,1.7525],[-0.7464,0.99,1.7275]],[[-0.753,0.9975,1.72],[-0.087,0.9975,1.72],[-0.08,0.9975,1.727],[-0.08,0.9975,1.753],[-0.087,0.9975,1.76],[-0.753,0.9975,1.76],[-0.76,0.9975,1.753],[-0.76,0.9975,1.727]],[[-0.753,1.0825,1.72],[-0.087,1.0825,1.72],[-0.08,1.0825,1.727],[-0.08,1.0825,1.753],[-0.087,1.0825,1.76],[-0.753,1.0825,1.76],[-0.76,1.0825,1.753],[-0.76,1.0825,1.727]],[[-0.7397,1.09,1.7208],[-0.1003,1.09,1.7208],[-0.0936,1.09,1.7275],[-0.0936,1.09,1.7525],[-0.1003,1.09,1.7592],[-0.7397,1.09,1.7592],[-0.7464,1.09,1.7525],[-0.7464,1.09,1.7275]]],interpolation:"linear",caps:true});
+let m_door_diag_brace_left = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.0682,0.3545,1.74],[-0.0841,0.3473,1.7097],[-0.1159,0.3327,1.7097],[-0.1318,0.3255,1.74],[-0.1159,0.3327,1.7703],[-0.0841,0.3473,1.7703]],[[-0.7082,1.7546,1.74],[-0.7241,1.7473,1.7097],[-0.7559,1.7327,1.7097],[-0.7718,1.7254,1.74],[-0.7559,1.7327,1.7703],[-0.7241,1.7473,1.7703]]],interpolation:"linear",caps:true});
+let m_side_framed_window_left = capability.invoke("hypermedia.manifold.loft", {sections:[[[-2.0164,1.08,-0.5568],[-1.9636,1.08,-0.5568],[-1.9516,1.08,-0.5448],[-1.9516,1.08,0.5448],[-1.9636,1.08,0.5568],[-2.0164,1.08,0.5568],[-2.0284,1.08,0.5448],[-2.0284,1.08,-0.5448]],[[-2.018,1.134,-0.58],[-1.962,1.134,-0.58],[-1.95,1.134,-0.568],[-1.95,1.134,0.568],[-1.962,1.134,0.58],[-2.018,1.134,0.58],[-2.03,1.134,0.568],[-2.03,1.134,-0.568]],[[-2.018,1.746,-0.58],[-1.962,1.746,-0.58],[-1.95,1.746,-0.568],[-1.95,1.746,0.568],[-1.962,1.746,0.58],[-2.018,1.746,0.58],[-2.03,1.746,0.568],[-2.03,1.746,-0.568]],[[-2.0164,1.8,-0.5568],[-1.9636,1.8,-0.5568],[-1.9516,1.8,-0.5448],[-1.9516,1.8,0.5448],[-1.9636,1.8,0.5568],[-2.0164,1.8,0.5568],[-2.0284,1.8,0.5448],[-2.0284,1.8,-0.5448]]],interpolation:"linear",caps:true});
+let m_front_barn_door_right = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.0672,0.24,1.6516],[0.7728,0.24,1.6516],[0.7848,0.24,1.6636],[0.7848,0.24,1.7164],[0.7728,0.24,1.7284],[0.0672,0.24,1.7284],[0.0552,0.24,1.7164],[0.0552,0.24,1.6636]],[[0.052,0.36,1.65],[0.788,0.36,1.65],[0.8,0.36,1.662],[0.8,0.36,1.718],[0.788,0.36,1.73],[0.052,0.36,1.73],[0.04,0.36,1.718],[0.04,0.36,1.662]],[[0.052,1.72,1.65],[0.788,1.72,1.65],[0.8,1.72,1.662],[0.8,1.72,1.718],[0.788,1.72,1.73],[0.052,1.72,1.73],[0.04,1.72,1.718],[0.04,1.72,1.662]],[[0.0672,1.84,1.6516],[0.7728,1.84,1.6516],[0.7848,1.84,1.6636],[0.7848,1.84,1.7164],[0.7728,1.84,1.7284],[0.0672,1.84,1.7284],[0.0552,1.84,1.7164],[0.0552,1.84,1.6636]]],interpolation:"linear",caps:true});
+let m_door_cross_batten_right = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.1003,0.99,1.7208],[0.7397,0.99,1.7208],[0.7464,0.99,1.7275],[0.7464,0.99,1.7525],[0.7397,0.99,1.7592],[0.1003,0.99,1.7592],[0.0936,0.99,1.7525],[0.0936,0.99,1.7275]],[[0.087,0.9975,1.72],[0.753,0.9975,1.72],[0.76,0.9975,1.727],[0.76,0.9975,1.753],[0.753,0.9975,1.76],[0.087,0.9975,1.76],[0.08,0.9975,1.753],[0.08,0.9975,1.727]],[[0.087,1.0825,1.72],[0.753,1.0825,1.72],[0.76,1.0825,1.727],[0.76,1.0825,1.753],[0.753,1.0825,1.76],[0.087,1.0825,1.76],[0.08,1.0825,1.753],[0.08,1.0825,1.727]],[[0.1003,1.09,1.7208],[0.7397,1.09,1.7208],[0.7464,1.09,1.7275],[0.7464,1.09,1.7525],[0.7397,1.09,1.7592],[0.1003,1.09,1.7592],[0.0936,1.09,1.7525],[0.0936,1.09,1.7275]]],interpolation:"linear",caps:true});
+let m_door_diag_brace_right = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.0682,0.3545,1.74],[0.0841,0.3473,1.7703],[0.1159,0.3327,1.7703],[0.1318,0.3255,1.74],[0.1159,0.3327,1.7097],[0.0841,0.3473,1.7097]],[[0.7082,1.7546,1.74],[0.7241,1.7473,1.7703],[0.7559,1.7327,1.7703],[0.7718,1.7254,1.74],[0.7559,1.7327,1.7097],[0.7241,1.7473,1.7097]]],interpolation:"linear",caps:true});
+let m_side_framed_window_right = capability.invoke("hypermedia.manifold.loft", {sections:[[[1.9636,1.08,-0.5568],[2.0164,1.08,-0.5568],[2.0284,1.08,-0.5448],[2.0284,1.08,0.5448],[2.0164,1.08,0.5568],[1.9636,1.08,0.5568],[1.9516,1.08,0.5448],[1.9516,1.08,-0.5448]],[[1.962,1.134,-0.58],[2.018,1.134,-0.58],[2.03,1.134,-0.568],[2.03,1.134,0.568],[2.018,1.134,0.58],[1.962,1.134,0.58],[1.95,1.134,0.568],[1.95,1.134,-0.568]],[[1.962,1.746,-0.58],[2.018,1.746,-0.58],[2.03,1.746,-0.568],[2.03,1.746,0.568],[2.018,1.746,0.58],[1.962,1.746,0.58],[1.95,1.746,0.568],[1.95,1.746,-0.568]],[[1.9636,1.8,-0.5568],[2.0164,1.8,-0.5568],[2.0284,1.8,-0.5448],[2.0284,1.8,0.5448],[2.0164,1.8,0.5568],[1.9636,1.8,0.5568],[1.9516,1.8,0.5448],[1.9516,1.8,-0.5448]]],interpolation:"linear",caps:true});
+// --- Pitched Gable Roof, Front Gable Tympanum, Hay-Loft Hatch, Hoist Beam & Rooftop Solar ---
+let m_barn_gable_roof = capability.invoke("hypermedia.manifold.loft", {sections:[[[-2.22,2.48,-1.88],[0.0,3.52,-1.88],[2.22,2.48,-1.88],[2.22,2.58,-1.88],[1.11,3.1,-1.88],[0.0,3.62,-1.88],[-1.11,3.1,-1.88],[-2.22,2.58,-1.88]],[[-2.22,2.48,-0.658],[0.0,3.52,-0.658],[2.22,2.48,-0.658],[2.22,2.58,-0.658],[1.11,3.1,-0.658],[0.0,3.62,-0.658],[-1.11,3.1,-0.658],[-2.22,2.58,-0.658]],[[-2.22,2.48,0.658],[0.0,3.52,0.658],[2.22,2.48,0.658],[2.22,2.58,0.658],[1.11,3.1,0.658],[0.0,3.62,0.658],[-1.11,3.1,0.658],[-2.22,2.58,0.658]],[[-2.22,2.48,1.88],[0.0,3.52,1.88],[2.22,2.48,1.88],[2.22,2.58,1.88],[1.11,3.1,1.88],[0.0,3.62,1.88],[-1.11,3.1,1.88],[-2.22,2.58,1.88]]],interpolation:"linear",caps:true});
+let m_front_gable_ridge_post = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.0552,2.48,1.6028],[0.0552,2.48,1.6028],[0.0672,2.48,1.6148],[0.0672,2.48,1.7252],[0.0552,2.48,1.7372],[-0.0552,2.48,1.7372],[-0.0672,2.48,1.7252],[-0.0672,2.48,1.6148]],[[-0.058,2.558,1.6],[0.058,2.558,1.6],[0.07,2.558,1.612],[0.07,2.558,1.728],[0.058,2.558,1.74],[-0.058,2.558,1.74],[-0.07,2.558,1.728],[-0.07,2.558,1.612]],[[-0.058,3.442,1.6],[0.058,3.442,1.6],[0.07,3.442,1.612],[0.07,3.442,1.728],[0.058,3.442,1.74],[-0.058,3.442,1.74],[-0.07,3.442,1.728],[-0.07,3.442,1.612]],[[-0.0552,3.52,1.6028],[0.0552,3.52,1.6028],[0.0672,3.52,1.6148],[0.0672,3.52,1.7252],[0.0552,3.52,1.7372],[-0.0552,3.52,1.7372],[-0.0672,3.52,1.7252],[-0.0672,3.52,1.6148]]],interpolation:"linear",caps:true});
+let m_hay_loft_loading_hatch = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.3624,2.52,1.6716],[0.3624,2.52,1.6716],[0.3744,2.52,1.6836],[0.3744,2.52,1.7364],[0.3624,2.52,1.7484],[-0.3624,2.52,1.7484],[-0.3744,2.52,1.7364],[-0.3744,2.52,1.6836]],[[-0.378,2.571,1.67],[0.378,2.571,1.67],[0.39,2.571,1.682],[0.39,2.571,1.738],[0.378,2.571,1.75],[-0.378,2.571,1.75],[-0.39,2.571,1.738],[-0.39,2.571,1.682]],[[-0.378,3.149,1.67],[0.378,3.149,1.67],[0.39,3.149,1.682],[0.39,3.149,1.738],[0.378,3.149,1.75],[-0.378,3.149,1.75],[-0.39,3.149,1.738],[-0.39,3.149,1.682]],[[-0.3624,3.2,1.6716],[0.3624,3.2,1.6716],[0.3744,3.2,1.6836],[0.3744,3.2,1.7364],[0.3624,3.2,1.7484],[-0.3624,3.2,1.7484],[-0.3744,3.2,1.7364],[-0.3744,3.2,1.6836]]],interpolation:"linear",caps:true});
+let m_loft_projecting_hoist_beam = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.0456,3.3,1.5744],[0.0456,3.3,1.5744],[0.0576,3.3,1.5864],[0.0576,3.3,2.2536],[0.0456,3.3,2.2656],[-0.0456,3.3,2.2656],[-0.0576,3.3,2.2536],[-0.0576,3.3,1.5864]],[[-0.048,3.309,1.56],[0.048,3.309,1.56],[0.06,3.309,1.572],[0.06,3.309,2.268],[0.048,3.309,2.28],[-0.048,3.309,2.28],[-0.06,3.309,2.268],[-0.06,3.309,1.572]],[[-0.048,3.411,1.56],[0.048,3.411,1.56],[0.06,3.411,1.572],[0.06,3.411,2.268],[0.048,3.411,2.28],[-0.048,3.411,2.28],[-0.06,3.411,2.268],[-0.06,3.411,1.572]],[[-0.0456,3.42,1.5744],[0.0456,3.42,1.5744],[0.0576,3.42,1.5864],[0.0576,3.42,2.2536],[0.0456,3.42,2.2656],[-0.0456,3.42,2.2656],[-0.0576,3.42,2.2536],[-0.0576,3.42,1.5864]]],interpolation:"linear",caps:true});
+let m_roof_solar_array = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.3632,3.015,-1.052],[1.8368,3.015,-1.052],[1.8488,3.015,-1.04],[1.8488,3.015,1.24],[1.8368,3.015,1.252],[0.3632,3.015,1.252],[0.3512,3.015,1.24],[0.3512,3.015,-1.04]],[[0.332,3.0187,-1.1],[1.868,3.0187,-1.1],[1.88,3.0187,-1.088],[1.88,3.0187,1.288],[1.868,3.0187,1.3],[0.332,3.0187,1.3],[0.32,3.0187,1.288],[0.32,3.0187,-1.088]],[[0.332,3.0612,-1.1],[1.868,3.0612,-1.1],[1.88,3.0612,-1.088],[1.88,3.0612,1.288],[1.868,3.0612,1.3],[0.332,3.0612,1.3],[0.32,3.0612,1.288],[0.32,3.0612,-1.088]],[[0.3632,3.065,-1.052],[1.8368,3.065,-1.052],[1.8488,3.065,-1.04],[1.8488,3.065,1.24],[1.8368,3.065,1.252],[0.3632,3.065,1.252],[0.3512,3.065,1.24],[0.3512,3.065,-1.04]]],interpolation:"linear",caps:true});
+// --- Foreground Community Nursery Raised Seedling Boxes (+Z) & Stacked Golden Straw Bales (+X) ---
+let m_nursery_seedling_bed_0 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-1.8088,0.23,1.8224],[-0.9112,0.23,1.8224],[-0.8992,0.23,1.8344],[-0.8992,0.23,2.4056],[-0.9112,0.23,2.4176],[-1.8088,0.23,2.4176],[-1.8208,0.23,2.4056],[-1.8208,0.23,1.8344]],[[-1.828,0.2585,1.81],[-0.892,0.2585,1.81],[-0.88,0.2585,1.822],[-0.88,0.2585,2.418],[-0.892,0.2585,2.43],[-1.828,0.2585,2.43],[-1.84,0.2585,2.418],[-1.84,0.2585,1.822]],[[-1.828,0.5815,1.81],[-0.892,0.5815,1.81],[-0.88,0.5815,1.822],[-0.88,0.5815,2.418],[-0.892,0.5815,2.43],[-1.828,0.5815,2.43],[-1.84,0.5815,2.418],[-1.84,0.5815,1.822]],[[-1.8088,0.61,1.8224],[-0.9112,0.61,1.8224],[-0.8992,0.61,1.8344],[-0.8992,0.61,2.4056],[-0.9112,0.61,2.4176],[-1.8088,0.61,2.4176],[-1.8208,0.61,2.4056],[-1.8208,0.61,1.8344]]],interpolation:"linear",caps:true});
+let m_nursery_seedling_bed_1 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.9112,0.23,1.8224],[1.8088,0.23,1.8224],[1.8208,0.23,1.8344],[1.8208,0.23,2.4056],[1.8088,0.23,2.4176],[0.9112,0.23,2.4176],[0.8992,0.23,2.4056],[0.8992,0.23,1.8344]],[[0.892,0.2585,1.81],[1.828,0.2585,1.81],[1.84,0.2585,1.822],[1.84,0.2585,2.418],[1.828,0.2585,2.43],[0.892,0.2585,2.43],[0.88,0.2585,2.418],[0.88,0.2585,1.822]],[[0.892,0.5815,1.81],[1.828,0.5815,1.81],[1.84,0.5815,1.822],[1.84,0.5815,2.418],[1.828,0.5815,2.43],[0.892,0.5815,2.43],[0.88,0.5815,2.418],[0.88,0.5815,1.822]],[[0.9112,0.61,1.8224],[1.8088,0.61,1.8224],[1.8208,0.61,1.8344],[1.8208,0.61,2.4056],[1.8088,0.61,2.4176],[0.9112,0.61,2.4176],[0.8992,0.61,2.4056],[0.8992,0.61,1.8344]]],interpolation:"linear",caps:true});
+let m_golden_straw_bale_0 = capability.invoke("hypermedia.manifold.loft", {sections:[[[2.0816,0.1,0.1564],[2.5584,0.1,0.1564],[2.5984,0.1,0.1964],[2.5984,0.1,0.9036],[2.5584,0.1,0.9436],[2.0816,0.1,0.9436],[2.0416,0.1,0.9036],[2.0416,0.1,0.1964]],[[2.07,0.133,0.14],[2.57,0.133,0.14],[2.61,0.133,0.18],[2.61,0.133,0.92],[2.57,0.133,0.96],[2.07,0.133,0.96],[2.03,0.133,0.92],[2.03,0.133,0.18]],[[2.07,0.507,0.14],[2.57,0.507,0.14],[2.61,0.507,0.18],[2.61,0.507,0.92],[2.57,0.507,0.96],[2.07,0.507,0.96],[2.03,0.507,0.92],[2.03,0.507,0.18]],[[2.0816,0.54,0.1564],[2.5584,0.54,0.1564],[2.5984,0.54,0.1964],[2.5984,0.54,0.9036],[2.5584,0.54,0.9436],[2.0816,0.54,0.9436],[2.0416,0.54,0.9036],[2.0416,0.54,0.1964]]],interpolation:"linear",caps:true});
+let m_golden_straw_bale_1 = capability.invoke("hypermedia.manifold.loft", {sections:[[[2.0816,0.1,-0.7436],[2.5584,0.1,-0.7436],[2.5984,0.1,-0.7036],[2.5984,0.1,0.0036],[2.5584,0.1,0.0436],[2.0816,0.1,0.0436],[2.0416,0.1,0.0036],[2.0416,0.1,-0.7036]],[[2.07,0.133,-0.76],[2.57,0.133,-0.76],[2.61,0.133,-0.72],[2.61,0.133,0.02],[2.57,0.133,0.06],[2.07,0.133,0.06],[2.03,0.133,0.02],[2.03,0.133,-0.72]],[[2.07,0.507,-0.76],[2.57,0.507,-0.76],[2.61,0.507,-0.72],[2.61,0.507,0.02],[2.57,0.507,0.06],[2.07,0.507,0.06],[2.03,0.507,0.02],[2.03,0.507,-0.72]],[[2.0816,0.54,-0.7436],[2.5584,0.54,-0.7436],[2.5984,0.54,-0.7036],[2.5984,0.54,0.0036],[2.5584,0.54,0.0436],[2.0816,0.54,0.0436],[2.0416,0.54,0.0036],[2.0416,0.54,-0.7036]]],interpolation:"linear",caps:true});
+let m_golden_straw_bale_2 = capability.invoke("hypermedia.manifold.loft", {sections:[[[2.0816,0.54,-0.2936],[2.5584,0.54,-0.2936],[2.5984,0.54,-0.2536],[2.5984,0.54,0.4536],[2.5584,0.54,0.4936],[2.0816,0.54,0.4936],[2.0416,0.54,0.4536],[2.0416,0.54,-0.2536]],[[2.07,0.573,-0.31],[2.57,0.573,-0.31],[2.61,0.573,-0.27],[2.61,0.573,0.47],[2.57,0.573,0.51],[2.07,0.573,0.51],[2.03,0.573,0.47],[2.03,0.573,-0.27]],[[2.07,0.947,-0.31],[2.57,0.947,-0.31],[2.61,0.947,-0.27],[2.61,0.947,0.47],[2.57,0.947,0.51],[2.07,0.947,0.51],[2.03,0.947,0.47],[2.03,0.947,-0.27]],[[2.0816,0.98,-0.2936],[2.5584,0.98,-0.2936],[2.5984,0.98,-0.2536],[2.5984,0.98,0.4536],[2.5584,0.98,0.4936],[2.0816,0.98,0.4936],[2.0416,0.98,0.4536],[2.0416,0.98,-0.2536]]],interpolation:"linear",caps:true});
+
+// --- Multi-Clip Kinetics: NLA ActionChannelbag, Keyframe Tracks, Two-Bone IK, PGA Motor FTI & XPBD ---
+
+// --- Multi-Part Assembly Profile, Surface Maps, PBR Texture Set, Holographic 10D v2 Seal, M64 & EMF ---
+
+let assembly = capability.invoke("hypermedia.manifold.sweep_assembly_profile", {title:"Community Nursery, Seed Exchange & Reclaimed Timber Barn",parts:[{key:"stone_plinth",mesh:m_stone_plinth,semantic_id:"made:FoundationPlinth#stone_plinth",color:[0.46,0.44,0.39,1.0],roughness:0.9,metallic:0.04,shading:"smooth"},{key:"barn_timber_shell",parent:"stone_plinth",mesh:m_barn_timber_shell,semantic_id:"made:BarnWalls#barn_timber_shell",color:[0.68,0.3,0.18,1.0],roughness:0.72,metallic:0.04,shading:"smooth"},{key:"timber_post_0",parent:"barn_timber_shell",mesh:m_timber_post_0,semantic_id:"made:TimberPost#timber_post_0",color:[0.84,0.68,0.44,1.0],roughness:0.62,metallic:0.05,shading:"smooth"},{key:"timber_post_1",parent:"barn_timber_shell",mesh:m_timber_post_1,semantic_id:"made:TimberPost#timber_post_1",color:[0.84,0.68,0.44,1.0],roughness:0.62,metallic:0.05,shading:"smooth"},{key:"timber_post_2",parent:"barn_timber_shell",mesh:m_timber_post_2,semantic_id:"made:TimberPost#timber_post_2",color:[0.84,0.68,0.44,1.0],roughness:0.62,metallic:0.05,shading:"smooth"},{key:"timber_post_3",parent:"barn_timber_shell",mesh:m_timber_post_3,semantic_id:"made:TimberPost#timber_post_3",color:[0.84,0.68,0.44,1.0],roughness:0.62,metallic:0.05,shading:"smooth"},{key:"timber_post_4",parent:"barn_timber_shell",mesh:m_timber_post_4,semantic_id:"made:TimberPost#timber_post_4",color:[0.84,0.68,0.44,1.0],roughness:0.62,metallic:0.05,shading:"smooth"},{key:"timber_post_5",parent:"barn_timber_shell",mesh:m_timber_post_5,semantic_id:"made:TimberPost#timber_post_5",color:[0.84,0.68,0.44,1.0],roughness:0.62,metallic:0.05,shading:"smooth"},{key:"front_eave_girt",parent:"barn_timber_shell",mesh:m_front_eave_girt,semantic_id:"made:HeaderBeam#front_eave_girt",color:[0.84,0.68,0.44,1.0],roughness:0.62,metallic:0.05,shading:"smooth"},{key:"front_barn_door_left",parent:"barn_timber_shell",mesh:m_front_barn_door_left,semantic_id:"made:BarnDoor#front_barn_door_left",color:[0.42,0.24,0.14,1.0],roughness:0.66,metallic:0.06,shading:"smooth"},{key:"door_cross_batten_left",parent:"front_barn_door_left",mesh:m_door_cross_batten_left,semantic_id:"made:DoorBrace#door_cross_batten_left",color:[0.84,0.68,0.44,1.0],roughness:0.6,metallic:0.05,shading:"smooth"},{key:"door_diag_brace_left",parent:"front_barn_door_left",mesh:m_door_diag_brace_left,semantic_id:"made:DoorBrace#door_diag_brace_left",color:[0.84,0.68,0.44,1.0],roughness:0.6,metallic:0.05,shading:"smooth"},{key:"side_framed_window_left",parent:"barn_timber_shell",mesh:m_side_framed_window_left,semantic_id:"made:Window#side_framed_window_left",color:[0.84,0.68,0.44,1.0],roughness:0.6,metallic:0.05,shading:"smooth"},{key:"front_barn_door_right",parent:"barn_timber_shell",mesh:m_front_barn_door_right,semantic_id:"made:BarnDoor#front_barn_door_right",color:[0.42,0.24,0.14,1.0],roughness:0.66,metallic:0.06,shading:"smooth"},{key:"door_cross_batten_right",parent:"front_barn_door_right",mesh:m_door_cross_batten_right,semantic_id:"made:DoorBrace#door_cross_batten_right",color:[0.84,0.68,0.44,1.0],roughness:0.6,metallic:0.05,shading:"smooth"},{key:"door_diag_brace_right",parent:"front_barn_door_right",mesh:m_door_diag_brace_right,semantic_id:"made:DoorBrace#door_diag_brace_right",color:[0.84,0.68,0.44,1.0],roughness:0.6,metallic:0.05,shading:"smooth"},{key:"side_framed_window_right",parent:"barn_timber_shell",mesh:m_side_framed_window_right,semantic_id:"made:Window#side_framed_window_right",color:[0.84,0.68,0.44,1.0],roughness:0.6,metallic:0.05,shading:"smooth"},{key:"corrugated_gable_roof",parent:"barn_timber_shell",mesh:m_barn_gable_roof,semantic_id:"made:GableRoof#corrugated_gable_roof",color:[0.2,0.38,0.4,1.0],roughness:0.52,metallic:0.4,shading:"smooth"},{key:"front_gable_ridge_post",parent:"barn_timber_shell",mesh:m_front_gable_ridge_post,semantic_id:"made:RidgePost#front_gable_ridge_post",color:[0.84,0.68,0.44,1.0],roughness:0.62,metallic:0.05,shading:"smooth"},{key:"hay_loft_loading_hatch",parent:"barn_timber_shell",mesh:m_hay_loft_loading_hatch,semantic_id:"made:LoftHatch#hay_loft_loading_hatch",color:[0.42,0.24,0.14,1.0],roughness:0.65,metallic:0.06,shading:"smooth"},{key:"loft_projecting_hoist_beam",parent:"barn_timber_shell",mesh:m_loft_projecting_hoist_beam,semantic_id:"made:HoistBeam#loft_projecting_hoist_beam",color:[0.84,0.68,0.44,1.0],roughness:0.6,metallic:0.05,shading:"smooth"},{key:"roof_solar_array",parent:"corrugated_gable_roof",mesh:m_roof_solar_array,semantic_id:"made:SolarPanel#roof_solar_array",color:[0.1,0.24,0.46,1.0],roughness:0.16,metallic:0.35,shading:"smooth"},{key:"nursery_seedling_bed_0",parent:"stone_plinth",mesh:m_nursery_seedling_bed_0,semantic_id:"made:SeedlingBed#nursery_seedling_bed_0",color:[0.84,0.68,0.44,1.0],roughness:0.66,metallic:0.05,shading:"smooth"},{key:"nursery_seedling_bed_1",parent:"stone_plinth",mesh:m_nursery_seedling_bed_1,semantic_id:"made:SeedlingBed#nursery_seedling_bed_1",color:[0.84,0.68,0.44,1.0],roughness:0.66,metallic:0.05,shading:"smooth"},{key:"golden_straw_bale_0",parent:"stone_plinth",mesh:m_golden_straw_bale_0,semantic_id:"made:StrawBale#golden_straw_bale_0",color:[0.86,0.72,0.28,1.0],roughness:0.85,metallic:0.02,shading:"smooth"},{key:"golden_straw_bale_1",parent:"stone_plinth",mesh:m_golden_straw_bale_1,semantic_id:"made:StrawBale#golden_straw_bale_1",color:[0.86,0.72,0.28,1.0],roughness:0.85,metallic:0.02,shading:"smooth"},{key:"golden_straw_bale_2",parent:"stone_plinth",mesh:m_golden_straw_bale_2,semantic_id:"made:StrawBale#golden_straw_bale_2",color:[0.86,0.72,0.28,1.0],roughness:0.85,metallic:0.02,shading:"smooth"}]});
+
+let frame_mesh = capability.invoke("hypermedia.manifold.simplify", {
+    mesh: assembly.mesh, mode: "decimate", target_triangles: 4800, max_error: 0.0284
+});
+let unwrapped = capability.invoke("hypermedia.surface.unwrap_slim", { mesh: frame_mesh, iterations: 6 });
+let mikkt = capability.invoke("hypermedia.surface.compute_mikktspace", { mesh: frame_mesh, uvs: unwrapped.uvs });
+let surface_maps = capability.invoke("hypermedia.surface.synthesize_maps", {
+    side: 512, seed: 42108, tint: [0.7200,0.4600,0.3200], contrast: 0.24, relief: 0.005,
+    bands: [18, 4], band_strength: 0.28, roughness: 0.48, metallic: 0.16
+});
+let surface_pbr_set = capability.invoke("hypermedia.surface.pack_pbr_set", {
+    colour: surface_maps.colour, normal: surface_maps.normal, orm: surface_maps.orm
+});
+let bsdf = capability.invoke("hypermedia.surface.compile_bsdf_graph", {
+    closure: "principled_v2", base_color: [0.7200,0.4600,0.3200],
+    roughness: 0.48, metallic: 0.16, ior: 1.5, coat_weight: 0.0, thin_film_nm: 0.0
+});
+let pbr_base = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
+    mesh: frame_mesh, source_10d: unwrapped.container_10d, tangents: mikkt.tangents, bsdf_graph: bsdf.bsdf_json,
+    colour_map: surface_pbr_set.colour, normal_map: surface_pbr_set.normal, orm_map: surface_pbr_set.orm,
+    albedo: surface_maps.colour, entity_iri: "https://qualia.poiesis.org/entities/timber-storage-barn", topology: true, spatial_index: true
+});
+
+let skl2 = capability.invoke("hypermedia.kinetics.compile_skl2_rig", {
+    source: pbr_base,
+    joints: [
+        { iri: "https://qualia.poiesis.org/entities/timber-storage-barn#joint_structural_datum", swing_twist_rad: [0.05, 0.05, -0.05, 0.05], solver_regime: 0, bone_length_m: 1.242, segment_mass_kg: 5160.0, epistemic_tier: 1, confidence_q8: 250 },
+        { iri: "https://qualia.poiesis.org/entities/timber-storage-barn#joint_primary_mechanism", parent: 0, swing_twist_rad: [0.65, 0.65, -1.57, 1.57], solver_regime: 1, bone_length_m: 1.128, segment_mass_kg: 2150.0, epistemic_tier: 1, confidence_q8: 245 },
+        { iri: "https://qualia.poiesis.org/entities/timber-storage-barn#joint_service_port_or_socket", parent: 0, swing_twist_rad: [0.25, 0.25, -0.52, 0.52], solver_regime: 1, bone_length_m: 1.11, segment_mass_kg: 1290.0, epistemic_tier: 1, confidence_q8: 245 }
+    ]
+});
+let rig_binds = [
+    { iri: "https://qualia.poiesis.org/entities/timber-storage-barn#joint_structural_datum", world_position_m: [0.0, 0.0, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://qualia.poiesis.org/entities/timber-storage-barn#joint_primary_mechanism", world_position_m: [0.0, 1.953, 0.977], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://qualia.poiesis.org/entities/timber-storage-barn#joint_service_port_or_socket", world_position_m: [0.827, 1.065, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] }
+];
+let base_skin = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
+    source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
+    falloff_m: 5.994, actor_group_iri: "https://qualia.poiesis.org/entities/timber-storage-barn#joint_structural_datum", context_iri: "https://qualia.poiesis.org/entities/timber-storage-barn"
+});
+let skinned = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
+    source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
+    falloff_m: 5.994, actor_group_iri: "https://qualia.poiesis.org/entities/timber-storage-barn#joint_structural_datum", context_iri: "https://qualia.poiesis.org/entities/timber-storage-barn",
+    morph_targets: [
+        {
+            iri: "https://qualia.poiesis.org/entities/timber-storage-barn#morph_operational_deployment",
+            deltas: [{ vertex: 0, position_m: [0.0, 0.071, 0.08] }, { vertex: 1, position_m: [0.0, 0.0532, 0.0] }]
+        },
+        {
+            iri: "https://qualia.poiesis.org/entities/timber-storage-barn#morph_thermal_and_service_load",
+            deltas: [{ vertex: 2, position_m: [0.0, -0.0177, 0.0] }]
+        }
+    ]
+});
+let pheno_compact = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", {
+    source: base_skin.mesh, steps: 3, step_s: 0.015, mass_kg: 7912.0, rest_height_m: 3.55,
+    pivot_m: [0.0, 0.0, 0.0], initial_spring_displacement_m: -0.0532, initial_spring_velocity_m_s: 0.0
+});
+let pheno_heavy = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", {
+    source: base_skin.mesh, steps: 3, step_s: 0.015, mass_kg: 9288.0, rest_height_m: 3.55,
+    pivot_m: [0.0, 0.0, 0.0], initial_spring_displacement_m: 0.0426, initial_spring_velocity_m_s: 0.0
+});
+let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordances", {
+    source: skl2.container_10d,
+    taxon_iri: "https://qualia.poiesis.org/entities/timber-storage-barn",
+    envelope: {
+        length_m: [2.22, 8.88],
+        width_m: [1.88, 7.52],
+        height_m: [1.775, 7.1],
+        mass_kg: [3440.0, 21500.0]
+    },
+    frame_mass_kg: 8600.0,
+    phenotypes: [
+        { mesh: base_skin.mesh, mass_kg: 8600.0 },
+        { mesh: pheno_compact.mesh, mass_kg: 7912.0 },
+        { mesh: pheno_heavy.mesh, mass_kg: 9288.0 }
+    ],
+    mode_count: 2,
+    affordances: [
+        { action_iri: "https://qualia.poiesis.org/entities/timber-storage-barn#act_double_barn_doors_swing", anchor_joint_iri: "https://qualia.poiesis.org/entities/timber-storage-barn#joint_primary_mechanism", capability_iri: "https://qualia.poiesis.org/ontology#MechanismActuation", topic_iri: "https://qualia.poiesis.org/topic/double_barn_doors_swing", category: "physical" },
+        { action_iri: "https://qualia.poiesis.org/entities/timber-storage-barn#act_hay_loft_hatch_open", anchor_joint_iri: "https://qualia.poiesis.org/entities/timber-storage-barn#joint_structural_datum", capability_iri: "https://qualia.poiesis.org/ontology#StewardInspection", topic_iri: "https://qualia.poiesis.org/topic/hay_loft_hatch_open", category: "sensing" },
+        { action_iri: "https://qualia.poiesis.org/entities/timber-storage-barn#act_bind_planting_socket", anchor_joint_iri: "https://qualia.poiesis.org/entities/timber-storage-barn#joint_service_port_or_socket", capability_iri: "https://qualia.poiesis.org/ontology#PlantingSocketBind", topic_iri: "https://qualia.poiesis.org/topic/foreground_nursery_seedling_box_sockets", category: "physical" }
+    ],
+    developmental_keyframes: [
+        { age_days: 0.0, stage: 1, crown_scale: 1.0, trunk_scale: 1.0, lai_multiplier: 1.0 },
+        { age_days: 3650.0, stage: 2, crown_scale: 1.0, trunk_scale: 1.0, lai_multiplier: 0.98 },
+        { age_days: 10950.0, stage: 3, crown_scale: 1.0, trunk_scale: 1.0, lai_multiplier: 0.95 }
+    ]
+});
+let gtop_res = capability.invoke("qualia.topology.harbour_gtop_geometry_graphs", {
+    source: base_skin.mesh,
+    geometry_iri: "https://qualia.poiesis.org/entities/timber-storage-barn#gtop",
+    metric_regime: "Euclidean",
+    graphs: [
+        {
+            graph_iri: "https://qualia.poiesis.org/entities/timber-storage-barn#spatial_ports_clearances_and_sockets",
+            role: "SemanticOverlay",
+            morphology: "DirectedMultigraph",
+            anchors: [
+                { domain: "Vertex", cell_index: 0 },
+                { domain: "Vertex", cell_index: 1 },
+                { domain: "Vertex", cell_index: 2 }
+            ],
+            edges: []
+        }
+    ]
+});
+
+let xpbd_state = capability.invoke("hypermedia.kinetics.step_island_xpbd", {
+    bodies: [
+        { id: "foundation_datum", position: [0.0, 0.0, 0.0], velocity: [0.0, 0.0, 0.0], radius: 0.4, inv_mass: 0.0 },
+        { id: "primary_mechanism", position: [0.0, 1.775, 0.0], velocity: [0.01, 0.0, 0.0], radius: 0.35, inv_mass: 0.0 }
+    ],
+    area_override: { bounds_min: [-25.0, -2.0, -25.0], bounds_max: [25.0, 25.0, 25.0], gravity: [0.0, -9.81, 0.0], linear_damping: 0.22, wind: [0.5, 0.0, 0.2] },
+    dt: 0.015625, steps: 6, substeps: 4, ground_y: 0.0
+});
+let nla_eval = capability.invoke("hypermedia.kinetics.evaluate_nla_channelbag", {
+    strips: [
+        { name: "double_barn_doors_swing", start_time: 0.0, end_time: 1.2, weight: 1.0, blend_mode: "replace", start_val: [0.0, 0.0, 0.0], end_val: [0.0, 0.12, 0.0], transition: "sine" },
+        { name: "hay_loft_hatch_open", start_time: 0.3, end_time: 1.5, weight: 0.8, blend_mode: "add", start_val: [0.0, 0.0, 0.0], end_val: [0.05, 0.0, 0.0], transition: "cubic" }
+    ],
+    eval_time: 0.6
+});
+let ik_chain = capability.invoke("hypermedia.kinetics.solve_two_bone_ik", {
+    root: [0.0, 0.1, 0.0], target: [0.25, 0.55, 0.25], pole: [0.0, 1.0, 0.0], upper_length: 0.45, lower_length: 0.42
+});
+let motor_fti = capability.invoke("hypermedia.kinetics.interpolate_motor_fti", {
+    prev_position: [0.0, 0.0, 0.0], prev_rotation: [0.0, 0.0, 0.0, 1.0],
+    curr_position: [0.01, 0.0, 0.02], curr_rotation: [0.0, 0.0436, 0.0, 0.9990], alpha: 0.5, teleport: false
+});
+
+let lod1_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 1800, max_error: 0.0710 });
+let lod2_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 650, max_error: 0.1704 });
+let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, albedo: surface_maps.colour, entity_iri: "https://qualia.poiesis.org/entities/timber-storage-barn#lod1", topology: true, spatial_index: true });
+let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, albedo: surface_maps.colour, entity_iri: "https://qualia.poiesis.org/entities/timber-storage-barn#lod2", topology: true, spatial_index: true });
+
+let material_m64 = capability.invoke("hypermedia.geodesy.compile_m64", {
+    origin_lat_lon: [-35.326, 148.950], base_elevation_m: 535.0, grid_side: 16, record_mode: "strata",
+    strokes: [
+        { op: "raise", x: 8.0, y: 8.0, radius: 5.5, strength: 0.18, falloff: "gaussian" },
+        { op: "smooth", x: 8.0, y: 8.0, radius: 7.0, strength: 0.32, falloff: "gaussian" }
+    ]
+});
+let field_emf = capability.invoke("hypermedia.electromagnetics.compile_emf", {
+    origin: [-2.0, -0.5, -2.0], voxel_size: 1.0, grid_dims: [4, 4, 4], epoch_s: 1732060800.0,
+    sources: [{ position: [0.0, 1.2, 0.0], e_amplitude: [8.0, 7.5, 6.0], wavelength_nm: 555.0, phase: 0.0, stokes: [0.15, 0.05, 0.0] }],
+    dipoles: [{ position: [0.0, 0.6, 0.0], dipole_moment: [0.02, 0.03, 0.01], carrier_hz: 2400000000.0, potential_v: 24.0, label: "telemetry_and_power_bus" }],
+    constitutive: { epsilon_r: 5.8, mu_r: 1.0, conductivity_s_per_m: 0.038, model: "made_world_engineered_assembly", label: "timber-storage-barn EMF" }
+});
+let spectral_slice = capability.invoke("hypermedia.electromagnetics.render_spectral_slice", { emf: field_emf, axis: "z", slice_index: 2, width: 256, height: 256, exposure: 1.4 });
+let spectral_slice_png = capability.invoke("hypermedia.radiance.encode_rgba_png", { image: spectral_slice });
+
+let mut asset = { files: [
+    { key: "timber-storage-barn.10d", resource: eont_10d.container_10d },
+    { key: "timber-storage-barn-pbr.10d", resource: eont_10d.container_10d },
+    { key: "lods/lod0.10d", resource: skinned.container_10d },
+    { key: "lods/lod1.10d", resource: lod1_10d },
+    { key: "lods/lod2.10d", resource: lod2_10d },
+    { key: "timber-storage-barn-gtop.q42", resource: gtop_res.gtop },
+    { key: "timber-storage-barn-material.m64", resource: material_m64 },
+    { key: "timber-storage-barn-field.emf", resource: field_emf },
+    { key: "surface-albedo.png", resource: surface_pbr_set.colour },
+    { key: "surface-normal.png", resource: surface_pbr_set.normal },
+    { key: "surface-orm.png", resource: surface_pbr_set.orm },
+    { key: "spectral-slice.png", resource: spectral_slice_png },
+    { key: "turnaround.png", resource: assembly.turntable_png },
+    { key: "blueprint.svg", resource: assembly.blueprint_svg }
+] };
