@@ -32,3 +32,13 @@ artifacts:
   gtop_q42: "dist/timber-storage-barn-gtop.q42"
   index_q42: "dist/index.q42"
   artefact_q42: "dist/artefact.q42"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:74bfa269e6fb74aa8f76026a9853fb29d5106af313d570f77896b92d53ed4da0"
+  pre_upgrade_sha256: "74bfa269e6fb74aa8f76026a9853fb29d5106af313d570f77896b92d53ed4da0"
