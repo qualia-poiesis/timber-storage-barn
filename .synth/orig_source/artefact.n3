@@ -22,7 +22,7 @@
 @prefix port:   <urn:qualia:design:timber-storage-barn:port:> .
 
 design:rev1 a made:Artefact , made:AgriculturalBuilding , dcat:Dataset ;
-    owl:sameAs <did:q42:design:timber_storage_barn> ;
+    rdfs:seeAlso <did:q42:design:timber_storage_barn> ;
     dct:identifier <urn:qualia:design:timber-storage-barn:rev1> , <did:q42:design:timber_storage_barn> ;
     rdfs:label "Community Nursery, Seed Exchange & Reclaimed Timber Barn"@en ;
     dct:title "Community Nursery, Seed Exchange & Reclaimed Timber Barn — Holographic 10D v2 & Hypermedia (.hmc) Digital Twin"@en ;

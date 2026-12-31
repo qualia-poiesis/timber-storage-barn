@@ -1,24 +1,16 @@
-@prefix qualia: <https://qualiadb.org/ontology#> .
-@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
-@prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix qualia: <https://ns.civics.au/qualiadb/ontology#> .
+@prefix poiesis: <https://ns.civics.au/poiesis/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
 
-<https://qualia.poiesis.org/entities/timber-storage-barn>
-    a poiesis:EngineeredArtefactTwin ;
-    dcterms:title "Timber Storage Barn" ;
-    dcterms:creator "Timothy Charles Holborn" ;
-    dcterms:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
-    qualia:humanRightsBasis "UDHR Article 27(2) and ICESCR Article 15(1)(c) — moral and material interests of the natural-person author under Permissive Commons" ;
-    qualia:domain "made_world" ;
-    qualia:hasHolographic10dv2 true ;
-    qualia:hasSkl2Rig true ;
-    qualia:hasMrp1MorphTargets true ;
-    qualia:hasEontAffordances true ;
-    qualia:hasGtopBoundaryGraph <https://qualia.poiesis.org/entities/timber-storage-barn#gtop> ;
-    qualia:stratumL0 "structural_foundation_grade_and_material_continuum_m64" ;
-    qualia:stratumL1 "pga_skl2_articulated_mechanism_xpbd_and_gtop_spatial_ports" ;
-    qualia:stratumL2 "thermal_fluid_bus_and_service_wear_morph_dynamics" ;
-    qualia:stratumL3 "alloy_timber_ceramic_polymer_surface_chemistry" ;
-    qualia:stratumL4 "biocompatible_sanitation_food_and_water_stewardship_hygiene" ;
-    qualia:stratumL5 "community_grounds_circular_resource_and_socket_ecology" ;
-    qualia:stratumL6QuantumPhysics "principled_bsdf_photonic_pbr_and_telemetry_emf_coupling" .
+<https://ns.civics.au/poiesis/entities/timber-storage-barn> a poiesis:EngineeredArtefactTwin ;
+    dct:title "Timber Storage Barn" ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    qualia:assetCategory "landmark" ;
+    qualia:stratumL0 "architectural_foundation_plinth_and_site_continuum_m64" ;
+    qualia:stratumL1 "static_rigid_modular_civic_architecture_zero_skl2" ;
+    qualia:stratumL2 "passive_solar_thermal_mass_and_rainwater_dynamics" ;
+    qualia:stratumL3 "sandstone_bluestone_timber_glazing_and_alloy_bsdf" ;
+    qualia:stratumL4 "accessible_public_commons_and_daylighting_hygiene" ;
+    qualia:stratumL5 "civic_versus_civics_stewardship_and_aref_socket_graph" ;
+    qualia:stratumL6QuantumPhysics "principled_bsdf_architectural_glazing_and_photonic_pbr" .

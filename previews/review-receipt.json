@@ -58,7 +58,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 38336,
-    "path": "\\\\?\\C:\\github\\synth\\target-prod\\runs\\timber-storage-barn-20261121-013533-a3d1b8\\timber-storage-barn.10d",
+    "path": "\\/?/<workspace>/synth\\target-prod\\runs\\timber-storage-barn-20261121-013533-a3d1b8\\timber-storage-barn.10d",
     "sha256": "730c96d793d76f8beda5f9abb9d78ce3011c2d88be0dd857048726d3f12d690d"
   },
   "textures": {

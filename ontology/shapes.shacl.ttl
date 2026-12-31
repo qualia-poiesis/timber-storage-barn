@@ -1,13 +1,10 @@
-@prefix sh:   <http://www.w3.org/ns/shacl#> .
-@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
-@prefix made: <urn:qualia:made:> .
-@prefix design: <urn:qualia:design:timber-storage-barn:> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix poiesis: <https://ns.civics.au/poiesis/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-design:ArtefactShape a sh:NodeShape ;
-    sh:targetNode design:rev1 ;
-    sh:property [ sh:path made:lengthM ; sh:minCount 1 ; sh:datatype xsd:decimal ] ;
-    sh:property [ sh:path made:widthM ; sh:minCount 1 ; sh:datatype xsd:decimal ] ;
-    sh:property [ sh:path made:heightM ; sh:minCount 1 ; sh:datatype xsd:decimal ] ;
-    sh:property [ sh:path made:curbMassKg ; sh:minCount 1 ; sh:datatype xsd:decimal ] ;
-    sh:property [ sh:path made:hasComponent ; sh:minCount 3 ] ;
-    sh:property [ sh:path made:hasPort ; sh:minCount 1 ] .
+<https://ns.civics.au/poiesis/entities/timber-storage-barn#CivicLandmarkShape> a sh:NodeShape ;
+    sh:targetNode <https://ns.civics.au/poiesis/entities/timber-storage-barn> ;
+    sh:property [ sh:path poiesis:widthM ; sh:minCount 1 ; sh:datatype xsd:decimal ] ;
+    sh:property [ sh:path poiesis:heightM ; sh:minCount 1 ; sh:datatype xsd:decimal ] ;
+    sh:property [ sh:path poiesis:minYM ; sh:minCount 1 ; sh:datatype xsd:decimal ] ;
+    sh:property [ sh:path poiesis:modularMultiMaterial ; sh:minCount 1 ] .

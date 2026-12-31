@@ -10,7 +10,7 @@
 
 - **Class:** `made:AgriculturalBuilding`
 - **SI Dimensions:** `4.44 m (L) × 3.76 m (W) × 3.55 m (H)` · **Mass:** `8600.0 kg`
-- **Extraction & Upgrade Lineage:** Extracted & upgraded from C:/github/poiesis/game-demo/crates/rolling-commons-shell/src/asset_catalog.rs (storage-barn, barn-roof, hay-bale-stack) and the Community Nursery & Seed Exchange illustration.
+- **Extraction & Upgrade Lineage:** Extracted & upgraded from <workspace>/poiesis/game-demo/crates/rolling-commons-shell/src/asset_catalog.rs (storage-barn, barn-roof, hay-bale-stack) and the Community Nursery & Seed Exchange illustration.
 
 ## 2. Authored Sub-Assemblies & Multi-Clip Kinetics (`29` parts, `42` morphism calls)
 
