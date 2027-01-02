@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 748416,
-    "path": "\\\\?\\C:\\github\\poiesis\\timber-storage-barn\\dist\\timber-storage-barn.10d",
+    "path": "timber-storage-barn/dist/timber-storage-barn.10d",
     "sha256": "d1249698c6ff7287d0a7b62e6cbaacc0741329d74306c08b3ddcbd2b9ce69a50"
   },
   "textures": {
     "asset_key": "outputs/timber-storage-barn.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\timber-storage-barn\\dist\\timber-storage-barn.hmc",
+    "hmc_path": "timber-storage-barn/dist/timber-storage-barn.hmc",
     "hmc_sha256": "47a5814f51bc8249701ce22163147e1de20417a725f5753c51c86d02e1b699ab",
     "requested": 0,
     "resident": 0
